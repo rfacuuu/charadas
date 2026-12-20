@@ -1,0 +1,22 @@
+window.CATS=(window.CATS||[]).concat([
+{id:"famosos",nombre:"Famosos y streamers",emoji:"⭐",
+ f:["Messi","Coscu","Ibai","Auronplay","Rubius","Wanda Nara","Susana Giménez","Duki","Tini","El Diego"],
+ m:["El Mariana","Spreen","Rivers","Bizarrap","Mompi","Luzu","Jorge Rial","Nicole Neumann","Tinelli","La China Suárez"],
+ d:["Sergio Agüero","Pablo Lescano","El Polaco","Florencia Peña","Dady Brieva","Guillermo Francella","Narda Lepes","Julián Weich","Lali Espósito"]},
+{id:"animales",nombre:"Animales",emoji:"🦙",
+ f:["Perro","Gato","Caballo","Vaca","Gallina","León","Elefante","Pingüino","Ballena","Loro"],
+ m:["Llama","Vicuña","Yaguareté","Cóndor","Puma","Tucán","Carpincho","Nutria","Flamenco","Pulpo"],
+ d:["Ornitorrinco","Mantarraya","Escarabajo pelotero","Hormiga argentina","Ballena franca","Ciervo de los pantanos","Comadreja overa","Aguará guazú","Chinchilla"]},
+{id:"historia",nombre:"Historia",emoji:"🏛️",
+ f:["Colón","Revolución de Mayo","San Martín","Independencia","Belgrano","Malvinas","Perón","La Conquista","Pirámides","Guerra"],
+ m:["Cabildo Abierto","25 de Mayo","Cruce de los Andes","Rosas","Sarmiento","Yrigoyen","Segunda Guerra","Revolución Francesa","Imperio Azteca","Guerra Fría"],
+ d:["La Semana Trágica","El Cordobazo","Domingo Faustino Sarmiento","Presidencia de Roca","Inmigración europea","Crisis del 2001","Conquista del Desierto","Tratado de Versalles","Caída del Muro"]},
+{id:"trabajos",nombre:"Profesiones y oficios",emoji:"🔧",
+ f:["Médico","Maestro","Bombero","Policía","Cocinero","Chofer","Carpintero","Abogado","Vendedor","Peluquero"],
+ m:["Electricista","Plomero","Contador","Programador","Kinesiólogo","Barrendero","Carnicero","Albañil","Panadero","Enfermero"],
+ d:["Escribano","Geólogo","Traductor","Arquitecto","Periodista","Repartidor de delivery","Veterinario","Psicólogo","Soldador"]},
+{id:"salta",nombre:"Salta",emoji:"⛰️",
+ f:["Empanada salteña","Teleférico","Cerro San Bernardo","Cafayate","Torrontés","Tren a las Nubes","Peña","Güemes","Chicha","Cabildo"],
+ m:["Monumento a Güemes","Quebrada de San Lorenzo","MAAM","Museo de Alta Montaña","Rosario de la Frontera","La Catedral","Feria de Salta","Boliche de la esquina","Vino torrontés","Las Lomitas"],
+ d:["Niños del Llullaillaco","Cachi","Molinos","Seclantás","Vaqueros","El Carril","Museo Güemes","Fiesta del Milagro","La Viña"]}
+]);

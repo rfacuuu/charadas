@@ -1,0 +1,22 @@
+window.CATS=(window.CATS||[]).concat([
+{id:"arg",nombre:"Argentina",emoji:"🇦🇷",
+ f:["El Obelisco","Mate","Asado","La Boca","Maradona","Messi","Cataratas del Iguazú","Empanadas","Tango","Dulce de leche"],
+ m:["Cerro de los Siete Colores","Fernet con cola","El Chaltén","Gaucho","Martín Fierro","Feria de Mataderos","Buenos Aires","Salta la Linda","Choripán","Bombilla"],
+ d:["Quebrada de Humahuaca","El Calafate","Rosario","La Puna","Ushuaia","Río de la Plata","Provincia de Tucumán","Mendoza","Glaciar Perito Moreno"]},
+{id:"tv",nombre:"TV argentina",emoji:"📺",
+ f:["Gran Hermano","Casados con Hijos","Videomatch","Los Simpson","Telenovela","Showmatch","CQC","Fútbol para todos","Telefe","Cámara oculta"],
+ m:["Pepe Argento","Marcelo Tinelli","Poné a Francella","La Nena","Jorge Rial","Susana Giménez","Moria Casán","Almorzando con Mirtha","Los Roldán","Chiquititas"],
+ d:["Margarita Barrientos","Guido Kaczka","El Trece","Señorita Lee","Miguel del Sel","Nostalgia en cassette","MasterChef Celebrity","Cuestión de peso","El marginal"]},
+{id:"musica",nombre:"Música",emoji:"🎵",
+ f:["Soda Stereo","Duki","Charly García","Miranda!","Emilia","Bad Bunny","Cumbia","Guitarra","Los Beatles","Shakira"],
+ m:["Gustavo Cerati","De Música Ligera","Pimpinela","Los Fabulosos Cadillacs","Andrés Calamaro","Vicentico","Tini","María Becerra","Bersuit Vergarabat","Bomba de tiempo"],
+ d:["Luis Alberto Spinetta","Fito Páez","El Indio Solari","Mercedes Sosa","Patricio Rey y los Redonditos","Los Abuelos de la Nada","No Te Va Gustar","Carlos Gardel","Trueno"]},
+{id:"fut",nombre:"Fútbol",emoji:"⚽",
+ f:["Boca","River","Messi","Maradona","Gol","Arquero","Mundial","Penal","Camiseta 10","Barcelona"],
+ m:["La Bombonera","El Monumental","Independiente","Racing","San Lorenzo","Boca vs River","Lionel Scaloni","Dibu Martínez","Ángel Di María","Relator"],
+ d:["Vacilando el penal","Gol de Maradona a Inglaterra","Copa América 2021","Fútbol de barrio","Huracán","Vélez Sarsfield","El Muñeco Gallardo","Quilmes","Barrio Alberdi"]},
+{id:"memes",nombre:"Memes argentinos",emoji:"😂",
+ f:["El risitas","Gato y su vacío","Bad Bunny bailando","El peje","No lo sé Rick","Trollface","Sapo","Stonks","Señora de los memes","Temblar"],
+ m:["Cuando llega el domingo","Mi jefe no está","El gordo de los memes","La mano de Dios meme","Papu","El Chaqueño meme","Aura de poder","Y la casa?","El Diego meme","Cebolla y chocolate"],
+ d:["No me sale el meme","Era el primo","Cae la noche en el barrio","Coscu reaccionando","El meme del perro del sillón","Mucho texto","Che, una moneda","Nostalgia de la Pokédex","El meme del colectivo"]}
+]);

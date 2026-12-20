@@ -1,0 +1,22 @@
+window.CATS=(window.CATS||[]).concat([
+{id:"comida",nombre:"Comida",emoji:"🍽️",
+ f:["Asado","Empanada","Milanesa","Pizza","Locro","Helado","Alfajor","Medialunas","Choripán","Hamburguesa"],
+ m:["Manteca al pan","Milanesa napolitana","Chocotorta","Fugazza","Provoleta","Humita","Ravioles","Fainá","Submarino","Panqueque de dulce de leche"],
+ d:["Arroz con pollo de la abuela","Guiso de lentejas","Revuelto Gramajo","Matambre a la pizza","Mondongo","Chinchulines","Pastelitos de membrillo","Sándwich de miga","Vitel toné"]},
+{id:"pop",nombre:"Cultura pop",emoji:"🍿",
+ f:["Titanic","Harry Potter","Star Wars","Batman","Spider-Man","El Rey León","Toy Story","Disney","Netflix","Stranger Things"],
+ m:["Los Avengers","La Casa de Papel","El Señor de los Anillos","Juego de Tronos","Matrix","El Padrino","Barbie","Jurassic Park","Game of Thrones","Dark"],
+ d:["Breaking Bad","Better Call Saul","Oppenheimer","Dune","El Club de la Pelea","Requiem for a Dream","Black Mirror","Succession","Chernobyl"]},
+{id:"games",nombre:"Videojuegos",emoji:"🎮",
+ f:["Minecraft","GTA","PlayStation","Nintendo","Mario Bros","FIFA","Fortnite","Pac-Man","Tetris","Xbox","Palworld","Brawl Stars","Free Fire","Valorant","Mario Kart World"],
+ m:["Call of Duty","Zelda","Among Us","Roblox","Counter-Strike","Pokémon","God of War","The Last of Us","Resident Evil","Nintendo Switch","Helldivers","Marvel Rivals","R.E.P.O.","Monster Hunter Wilds","Split Fiction","Hades II"],
+ d:["Red Dead Redemption","Dark Souls","Elden Ring","League of Legends","Metal Gear Solid","Silent Hill","Crash Bandicoot","Age of Empires","Hollow Knight","ARC Raiders","Schedule I","Peak","Silksong","Slay the Spire 2"]},
+{id:"gral",nombre:"Cultura general",emoji:"🌍",
+ f:["La Luna","El Sol","Einstein","Piramides de Egipto","Amazonas","Everest","Napoleón","Cleopatra","Océano Pacífico","Volcán"],
+ m:["Teoría de la relatividad","Muro de Berlín","Segunda Guerra Mundial","ADN","Agujero negro","Machu Picchu","Roma","Telescopio Hubble","Fotosíntesis","Gravedad"],
+ d:["Revolución Industrial","Imperio Romano","Genoma humano","Ley de Newton","Penicilina","Ecuador terrestre","Bomba atómica","Coliseo","Magna Carta"]},
+{id:"lunfardo",nombre:"Frases y lunfardo",emoji:"🗣️",
+ f:["Che","Boludo","Laburar","Morfar","Pibe","Chabón","Guita","Bondi","Zafar","Copado"],
+ m:["Al pedo","De una","Ni en pedo","Tirar la chancleta","Hacerse el otario","Meterse la lengua al bolsillo","Estar en la lona","Quedarse de una","Romper las pelotas","Mala leche"],
+ d:["Morfar como un pelotudo","Tener la re pila","Andar en cualquiera","Mamarse un viaje","Cagar a pedos","Hacer la gamba","Quedarse en la vía","Tirar la posta","Meterse en el baile"]}
+]);

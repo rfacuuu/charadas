@@ -1,0 +1,10 @@
+{
+  "name": "Charadas AR",
+  "short_name": "Charadas",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0b12",
+  "theme_color": "#0b0b12",
+  "icons": []
+}

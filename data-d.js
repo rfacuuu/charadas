@@ -1,0 +1,22 @@
+window.CATS=(window.CATS||[]).concat([
+{id:"gen2000",nombre:"Generación 2000",emoji:"📱",
+ f:["Dragon Ball Z","Los Sims","Messenger","Fotolog","Metin2","GTA San Andreas","Pokémon","Rap del momento","PlayStation 2","Tuenti"],
+ m:["Cyber","Reggaetón viejo","Emo","Cumbia villera","MP3","Metin2 private server","Habbo","Taringa","Los Piojos","Telo"],
+ d:["Cheto vs negro","Cumbia pop","Barrio Norte","Plan B","Tunning","Flaite","Pokémon de oro","Viejas locas","Haceme el aguante"]},
+{id:"nostalgia",nombre:"Nostalgia",emoji:"📼",
+ f:["VHS","Diskette","Walkman","Nokia 1100","Tazos","Cartas Pokémon","Coca en botella","Tiza en la vereda","Teléfono fijo","Casete"],
+ m:["Revista Billiken","Chicle Bubbaloo","Cámara de rollo","Disco de vinilo","Máquina de escribir","Fax","Radio a pilas","Tocadiscos","Cybers","La enciclopedia en CD"],
+ d:["Módem que hace ruido","TV de tubo","Bicicleta con cambios","Compactera","Videoclub","Disquete de Word","Botón de rebobinar","Moneda de 1 peso","Alfajor viejo"]},
+{id:"barrio",nombre:"Cosas de barrio",emoji:"🏘️",
+ f:["La canchita","El kiosco","La plaza","El club","La esquina","La bicicleta","El remís","El almacén","La vereda","El baldío"],
+ m:["El carrito de los choripanes","La vieja del kiosco","Fútbol en la calle","El vecino que pone cumbia","La cancha de tierra","El potrero","La pizzería de la esquina","El que cobra el gas","La fiesta en la casa de al lado","El pibe que vende chipá"],
+ d:["El que arregla la moto en la puerta","La vecina que mira por la ventana","La quermés del club","El clásico del barrio","La cortada","El que te pide una moneda","La alarma que suena siempre","La fiesta hasta las 5","El árbol de la esquina"]},
+{id:"argento",nombre:"Solo para argentinos",emoji:"🧉",
+ f:["La SUBE","El subte","El mate","El telo","El bidet","La yerba","El aguinaldo","El colectivo","La cancha","El pan dulce"],
+ m:["Mate cocido","Mate amargo","El cocinero de la esquina","La cábala del fútbol","El asado de domingo","El DNI","El clavo del colectivo","La tarjeta del súper","El 25 de Mayo","La cola en el banco"],
+ d:["El que se mete en la fila","La moza del bar","El clásico de la ciudad","La feria del parque","El changuito del súper","El que habla de fútbol sin saber","La vuelta a la manzana","El baile del pueblo","La cábala del domingo"]},
+{id:"picante",nombre:"Picante (18+)",emoji:"🌶️",
+ f:["Beso de lengua","Ex en el boliche","Cuernos","Celos","Chongo","Mensaje a las 3 AM","Suegra","Tinder","Beso en la disco","Chape"],
+ m:["Amigo con derechos","Bailar pegado","Ex con el nuevo","Stalkear el perfil","Novio de verano","Aventura de una noche","Mensaje borracho","Rompieron y volvieron","Celos del ex","Te encontré en Tinder"],
+ d:["Doble vida","Suegra en la cama de al lado","Ex que escribe de madrugada","Gym después del boliche","Filtración en el grupo de WhatsApp","Cuernos con el mejor amigo","Telo de la ruta","Vuelta a la casa ajena","Confesión en el asado"]}
+]);

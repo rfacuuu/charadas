@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>CHARADAS 🇦🇷</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<div id="app">
+
+  <!-- HOME -->
+  <section class="screen active" id="s-home">
+    <div class="home-wrap">
+      <h1 class="logo">CHARADAS<span>🇦🇷</span></h1>
+      <p class="tag">El celular en la frente. Arriba acertás, abajo pasás.</p>
+      <button class="btn big" data-go="setup">JUGAR</button>
+      <div class="row">
+        <button class="btn ghost" data-go="ranking">RANKING</button>
+        <button class="btn ghost" data-go="ayuda">CÓMO SE JUEGA</button>
+      </div>
+      <p class="mini">Mejor en horizontal y con el volumen alto 🔊</p>
+    </div>
+  </section>
+
+  <!-- AYUDA -->
+  <section class="screen" id="s-ayuda">
+    <div class="pad">
+      <h2>Cómo se juega</h2>
+      <ol class="help">
+        <li>Elegí categorías, tiempo y dificultad.</li>
+        <li>Poné el nombre de quienes juegan (o de los equipos).</li>
+        <li>Apoyá el celular en la frente, en horizontal, con la pantalla hacia afuera.</li>
+        <li>Los demás te dan pistas. Si la adivinás, incliná el celular hacia <b>arriba</b>. Si te trabás, hacia <b>abajo</b>.</li>
+        <li>Si el sensor no engancha: tocá la mitad <b>de arriba</b> de la pantalla para acertar y la mitad <b>de abajo</b> para pasar.</li>
+        <li>Al terminar la ronda se anota el nombre y queda el puntaje en el ranking.</li>
+      </ol>
+      <p class="mini">Un solo celular alcanza. Los datos se guardan en este teléfono.</p>
+      <button class="btn ghost" data-go="home">VOLVER</button>
+    </div>
+  </section>
+
+  <!-- SETUP -->
+  <section class="screen" id="s-setup">
+    <div class="pad">
+      <h2>Armá la partida</h2>
+
+      <h3>1. Categorías</h3>
+      <div class="chips" id="cats"></div>
+      <div class="row small">
+        <button class="btn tiny ghost" id="cats-all">Todas</button>
+        <button class="btn tiny ghost" id="cats-none">Ninguna</button>
+        <button class="btn tiny ghost" id="cats-arg">Solo argento</button>
+        <button class="btn tiny ghost" id="cats-pic">Sin picante</button>
+      </div>
+
+      <h3>2. Tiempo</h3>
+      <div class="chips" id="tiempos"></div>
+
+      <h3>3. Dificultad</h3>
+      <div class="chips" id="dificultades"></div>
+
+      <h3>4. Modo</h3>
+      <div class="chips" id="modos"></div>
+
+      <h3 id="nombres-title">5. Jugadores</h3>
+      <div class="names" id="names"></div>
+      <div class="row small">
+        <input id="new-name" class="inp" placeholder="Nombre" maxlength="16" autocomplete="off">
+        <button class="btn tiny" id="add-name">AGREGAR</button>
+      </div>
+
+      <div class="spacer"></div>
+      <button class="btn big" id="to-ready">SEGUIR</button>
+      <button class="btn ghost" data-go="home">VOLVER</button>
+    </div>
+  </section>
+
+  <!-- READY -->
+  <section class="screen" id="s-ready">
+    <div class="pad center">
+      <h2>Antes de arrancar</h2>
+      <p class="lead" id="ready-lead">Apoyá el celular en la frente, en horizontal.</p>
+      <div class="sensor-box">
+        <p id="sensor-status" class="status">Sensor: sin activar</p>
+        <div class="tilt-meter"><div class="tilt-dot" id="tilt-dot"></div></div>
+        <div class="tilt-legend"><span id="leg-up">▲ ARRIBA = ACERTÓ</span><span id="leg-down">▼ ABAJO = PASÓ</span></div>
+        <div class="row small">
+          <button class="btn tiny" id="btn-sensor">ACTIVAR SENSOR</button>
+          <button class="btn tiny ghost" id="btn-calib">CALIBRAR</button>
+        </div>
+        <div class="row small">
+          <button class="btn tiny ghost" id="btn-invert">INVERTIR ARRIBA/ABAJO</button>
+        </div>
+      </div>
+      <p class="mini">Probá inclinar antes de arrancar: la barra y la leyenda marcan la dirección. Si está al revés, tocá INVERTIR. Si el sensor no engancha, se juega tocando la pantalla.</p>
+      <button class="btn big" id="start-round">EMPEZAR</button>
+      <button class="btn ghost" data-go="setup">VOLVER</button>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section class="screen" id="s-game">
+    <div class="hud">
+      <div class="hud-l"><span id="hud-player"></span><span class="streak" id="hud-streak"></span></div>
+      <div class="hud-c"><span id="hud-score">0</span></div>
+      <div class="hud-r"><span id="hud-timer">60</span><button id="btn-pause" class="pause">II</button></div>
+    </div>
+    <div class="zone zone-up" id="zone-up"><span class="zone-hint">▲ ACERTÓ</span></div>
+    <div class="card-wrap" id="card-wrap"><div class="card" id="card">...</div></div>
+    <div class="zone zone-down" id="zone-down"><span class="zone-hint">▼ PASÓ</span></div>
+    <div class="flash" id="flash"></div>
+    <div class="fx" id="fx"></div>
+    <div class="overlay" id="pause-overlay">
+      <h2>Pausa</h2>
+      <p class="mini">El cronómetro está frenado.</p>
+      <button class="btn" id="btn-resume">SEGUIR</button>
+      <button class="btn ghost" id="btn-endturn">TERMINAR TURNO</button>
+    </div>
+    <div class="overlay" id="rotate-overlay">
+      <h2>Girá el celular 📱</h2>
+      <p class="mini">Este juego se juega en horizontal.</p>
+    </div>
+  </section>
+
+  <!-- ROUND END -->
+  <section class="screen" id="s-roundend">
+    <div class="pad center">
+      <p class="mini" id="re-who"></p>
+      <h2 id="re-score">0</h2>
+      <p class="lead" id="re-detail"></p>
+      <h3>¿Quién jugó?</h3>
+      <div class="row small">
+        <input id="re-name" class="inp" maxlength="16" placeholder="Nombre" autocomplete="off">
+      </div>
+      <div class="spacer"></div>
+      <button class="btn big" id="btn-next">SIGUIENTE TURNO</button>
+      <button class="btn ghost" id="btn-finish">TERMINAR Y VER RESULTADOS</button>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="screen" id="s-results">
+    <div class="pad">
+      <h2>Resultados</h2>
+      <div id="res-table" class="table"></div>
+      <p class="mini" id="res-note"></p>
+      <div class="spacer"></div>
+      <button class="btn" id="btn-newgame">OTRA PARTIDA</button>
+      <button class="btn ghost" data-go="ranking">VER RANKING</button>
+      <button class="btn ghost" data-go="home">INICIO</button>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section class="screen" id="s-ranking">
+    <div class="pad">
+      <h2>Ranking</h2>
+      <div class="chips" id="rank-tabs">
+        <button class="chip on" data-tab="tabla">Tabla</button>
+        <button class="chip" data-tab="historial">Historial</button>
+        <button class="chip" data-tab="datos">Datos</button>
+      </div>
+      <div id="rank-tabla" class="tabpane">
+        <div id="rank-table" class="table"></div>
+      </div>
+      <div id="rank-historial" class="tabpane hidden">
+        <div id="hist-list" class="hist"></div>
+      </div>
+      <div id="rank-datos" class="tabpane hidden">
+        <p class="mini">Los datos viven en este teléfono. Exportalos antes de cambiar de celu o de borrar el navegador.</p>
+        <button class="btn" id="btn-export">EXPORTAR JSON</button>
+        <label class="btn ghost file">IMPORTAR JSON<input type="file" id="file-import" accept="application/json,.json"></label>
+        <button class="btn ghost danger" id="btn-reset">REINICIAR ESTADÍSTICAS</button>
+        <p class="mini" id="datos-info"></p>
+      </div>
+      <div class="spacer"></div>
+      <button class="btn ghost" data-go="home">INICIO</button>
+    </div>
+  </section>
+
+</div>
+<script src="data-a.js"></script>
+<script src="data-b.js"></script>
+<script src="data-c.js"></script>
+<script src="data-d.js"></script>
+<script src="app.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
